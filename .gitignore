@@ -1,0 +1,17 @@
+# Віртуальне середовище
+.venv/
+venv/
+
+# Налаштування PyCharm
+.idea/
+
+# Кеш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Системні файли macOS
+.DS_Store
+
+# Змінні середовища
+.env

@@ -1,0 +1,11 @@
+# Перевірка версії Python
+python --version
+
+# Встановлення необхідних бібліотек
+python -m pip install numpy pandas openpyxl
+
+# Збереження списку залежностей
+python -m pip freeze > requirements.txt
+
+# Запуск програми
+python main.py
